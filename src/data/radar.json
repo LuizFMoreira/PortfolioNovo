@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:39:01.112Z",
+  "updatedAt": "2026-11-28T17:18:05.190Z",
   "items": [
     {
       "id": "2d7f8b4f8454",
@@ -10,7 +10,10 @@
       "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
       "date": "2026-11-27T00:00:00.000Z",
       "excerpt": "",
-      "score": 0
+      "score": 0,
+      "titlePt": "Levando o Trainium3 para a pista: Gerando vídeos com o LTX-2.5",
+      "summaryPt": "Levando o Trainium3 para a pista: Gerando vídeos com o LTX-2.5",
+      "ai": true
     },
     {
       "id": "02a088434703",
@@ -111,15 +114,60 @@
       "ai": true
     },
     {
-      "id": "8b62149719af",
+      "id": "2607e0272e79",
       "col": "seguranca",
       "source": "BleepingComputer",
       "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
-      "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
-      "date": "2026-11-27T17:06:13.000Z",
-      "excerpt": "A zero-day vulnerability in the Cacti network monitoring platform has been publicly disclosed, along with a proof-of-concept exploit that lets unauthenticated attackers execute commands on vulnerable servers. [...]",
-      "score": 0
+      "url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "date": "2026-11-28T15:32:49.000Z",
+      "excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "score": 0,
+      "titlePt": "Utilitários Q-Dir e DesktopOK do Windows comprometidos para propagar RAT em Python",
+      "summaryPt": "Canais oficiais de distribuição dos utilitários Q-Dir e DesktopOK do Windows foram comprometidos para entregar instaladores modificados contendo malware de acesso remoto baseado em Python.",
+      "ai": true
+    },
+    {
+      "id": "ed56aac972a3",
+      "col": "seguranca",
+      "source": "The Hacker News",
+      "type": "noticia",
+      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+      "date": "2026-11-28T08:08:11.000Z",
+      "excerpt": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in…",
+      "score": 0,
+      "titlePt": "Gerenciador de senhas pCloud é atingido por ciberataque envolvendo exposição de endereços de e-mail e tentativas de login",
+      "summaryPt": "O gerenciador multiplataforma pCloud Pass confirmou que foi alvo de um ciberataque após usuários relatarem a conexão de dispositivos desconhecidos às suas contas. A empresa suíça afirmou que o ataque foi rapidamente contido por sua equipe.",
+      "ai": true
+    },
+    {
+      "id": "c33ac200edb1",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
+      "title": "pCloud confirms password manager hack after suspicious login alerts",
+      "date": "2026-11-27T19:26:04.000Z",
+      "excerpt": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
+      "score": 0,
+      "titlePt": "pCloud confirma invasão em gerenciador de senhas após alertas de login suspeito",
+      "summaryPt": "O gerenciador de senhas pCloud Pass sofreu um ciberataque, com usuários relatando que dispositivos desconhecidos se conectaram às suas contas mesmo com a autenticação de dois fatores ativada.",
+      "ai": true
+    },
+    {
+      "id": "72cf1a5347d2",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
+      "title": "New Boston Scientific data breach exposes personal, medical info",
+      "date": "2026-11-27T18:57:42.000Z",
+      "excerpt": "Medical technology company Boston Scientific is sending data breach notices to individuals affected by a cyberattack on the firm. [...]",
+      "score": 0,
+      "titlePt": "Nova violação de dados da Boston Scientific expõe informações pessoais e médicas",
+      "summaryPt": "A empresa de tecnologia médica Boston Scientific está enviando avisos de violação de dados para indivíduos afetados por um ciberataque sofrido pela firma.",
+      "ai": true
     },
     {
       "id": "f01224df1f54",
@@ -130,29 +178,10 @@
       "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
       "date": "2026-11-27T16:36:11.000Z",
       "excerpt": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has…",
-      "score": 0
-    },
-    {
-      "id": "2778b393e634",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/us-air-force-cloud-platform-reportedly-hacked-in-latest-federal-breach/",
-      "title": "US Air Force cloud platform reportedly hacked in latest federal breach",
-      "date": "2026-11-27T15:09:40.000Z",
-      "excerpt": "Hackers have reportedly breached the US Air Force's Cloud One computing platform, adding to a recent wave of cyberattacks affecting US government agencies, including the FBI, CIA, and Treasury Department. [...]",
-      "score": 0
-    },
-    {
-      "id": "96edb4ed0f1c",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
-      "title": "Your Firewall Isn't Enough: The Hidden Risk of Unmanaged VMs",
-      "date": "2026-11-27T15:00:10.000Z",
-      "excerpt": "Forgotten virtual machines, unpatched servers, and excessive access permissions can create security blind spots across IT infrastructure. ISPsystem explains how centralized infrastructure management, access controls, and resource lifecycle automation can help reduce these risks. [...]",
-      "score": 0
+      "score": 0,
+      "titlePt": "Hackers suspeitos com ligação com o Vietnã têm como alvo o Sudeste Asiático em campanha de espionagem no Mar da China Meridional",
+      "summaryPt": "Um grupo de hackers patrocinado pelo Vietnã foi associado a ataques contra organizações militares, governamentais e legislativas do Sudeste Asiático com o objetivo de coletar inteligência sobre acordos de defesa e militares.",
+      "ai": true
     },
     {
       "id": "4895aa5a5bc0",
@@ -163,18 +192,10 @@
       "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
       "date": "2026-11-27T11:49:34.000Z",
       "excerpt": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool…",
-      "score": 0
-    },
-    {
-      "id": "415efee3262b",
-      "col": "seguranca",
-      "source": "The Hacker News",
-      "type": "noticia",
-      "url": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
-      "date": "2026-11-27T10:32:18.000Z",
-      "excerpt": "Most security metrics are not built to be used. They are built to be shown. Somewhere between the quarterly review and the next status update, a set of numbers gets assembled that looks reassuring in a room and tells almost no one what is actually happening across the environment that week.…",
-      "score": 0
+      "score": 0,
+      "titlePt": "Aplicativo da Microsoft Store encontrado distribuindo o Vinci RAT capaz de controle remoto de sistemas",
+      "summaryPt": "Pesquisadores de cibersegurança divulgaram detalhes de um ciberataque em que um agente de ameaças utilizou um aplicativo da Microsoft Store para entregar um cavalo de Troia de acesso remoto chamado Vinci RAT.",
+      "ai": true
     },
     {
       "id": "284a8dbee52e",
@@ -185,7 +206,10 @@
       "title": "CVE-2026-120705: OSGeo GeoServer",
       "date": "2026-11-27T00:00:00.000Z",
       "excerpt": "OSGeo GeoServer XML Injection Vulnerability. OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID…",
-      "score": 0
+      "score": 0,
+      "titlePt": "CVE-2026-120705: OSGeo GeoServer",
+      "summaryPt": "O OSGeo GeoServer contém uma vulnerabilidade de injeção de XML que permite que um invasor remoto não autenticado faça o servidor ler arquivos de texto locais ou buscar URLs HTTP ou HTTPS especificadas pelo invasor.",
+      "ai": true
     },
     {
       "id": "df885d426e95",
@@ -196,7 +220,10 @@
       "title": "CVE-2026-129243: OSGeo GeoServer",
       "date": "2026-11-27T00:00:00.000Z",
       "excerpt": "OSGeo GeoServer Incorrect Authorization Vulnerability. GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service…",
-      "score": 0
+      "score": 0,
+      "titlePt": "CVE-2026-129243: OSGeo GeoServer",
+      "summaryPt": "O GeoServer contém uma vulnerabilidade de autorização incorreta que permite que um invasor remoto não autenticado ignore verificações de função em nível de serviço.",
+      "ai": true
     },
     {
       "id": "22aabaf99bf8",
@@ -249,7 +276,10 @@
       "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
       "date": "2026-11-24T19:00:00.000Z",
       "excerpt": "Linear attention offers an efficient solution for long-sequence modeling via linear complexity and fixed-size recurrent states. Gated DeltaNet-2 (GDN-2) introduces independent channel-wise control over erasure and writing, enhancing state-update expressiveness and in-context retrieval, yet it…",
-      "score": 126
+      "score": 135,
+      "titlePt": "Stable Gated DeltaNet-2: Compreendendo e mitigando a instabilidade de estado recorrente",
+      "summaryPt": "A atenção linear oferece uma solução eficiente para modelagem de sequências longas por meio de complexidade linear e estados recorrentes de tamanho fixo, introduzindo controle independente sobre apagamento e gravação.",
+      "ai": true
     },
     {
       "id": "ea247b47b521",
@@ -260,20 +290,23 @@
       "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
       "date": "2026-11-24T19:00:00.000Z",
       "excerpt": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span…",
-      "score": 100
+      "score": 113,
+      "titlePt": "OS-Omni: Avaliando agentes generalistas de uso de computador em fluxos de trabalho de longo prazo entre plataformas",
+      "summaryPt": "Espera-se cada vez mais que agentes de uso de computador concluam objetivos realistas de usuários em vez de ações de interface isoladas.",
+      "ai": true
     },
     {
-      "id": "7fc61acd4d15",
+      "id": "07af9c5780f0",
       "col": "papers",
       "source": "Hugging Face Daily Papers",
       "type": "preprint",
-      "url": "https://huggingface.co/papers/2611.34923",
-      "title": "Mixture-of-Loops Transformer",
+      "url": "https://huggingface.co/papers/2611.34813",
+      "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
       "date": "2026-11-24T19:00:00.000Z",
-      "excerpt": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops…",
-      "score": 74,
-      "titlePt": "Transformador de Mistura de Loops",
-      "summaryPt": "Transformadores em looping aumentam a expressividade reutilizando camadas compartilhadas entre loops, mas ao custo de eficiência.",
+      "excerpt": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium,…",
+      "score": 63,
+      "titlePt": "Resolva visão com código: Agentes de codificação são raciocinadores visuais mais fortes do que modelos de vídeo",
+      "summaryPt": "Modelos de geração de vídeo são cada vez mais avaliados como raciocinadores visuais, sendo considerados vantajosos porque o raciocínio é nativo do meio visual.",
       "ai": true
     }
   ]
