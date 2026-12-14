@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:48:49.634Z",
+  "updatedAt": "2026-12-14T00:25:28.695Z",
   "items": [
     {
       "id": "b6eb3b962eac",
@@ -114,6 +114,34 @@
       "ai": true
     },
     {
+      "id": "ee9febba20f1",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "date": "2026-12-13T15:26:13.000Z",
+      "excerpt": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+      "score": 0,
+      "titlePt": "Cloudflare encerrará seu serviço de DNS 1.1.1.1 na Bélgica em 2 de janeiro",
+      "summaryPt": "A Cloudflare retirará seu resolvedor de DNS público da Bélgica após uma ordem judicial que exige o bloqueio de sites de pirataria.",
+      "ai": true
+    },
+    {
+      "id": "56a924eb7a65",
+      "col": "seguranca",
+      "source": "The Hacker News",
+      "type": "noticia",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "date": "2026-12-13T06:14:43.000Z",
+      "excerpt": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as…",
+      "score": 0,
+      "titlePt": "Hackers ligados à China usam iscas de enchentes no Nepal e no Tibete em campanha de phishing contra mais de 200",
+      "summaryPt": "Um agente de ameaças ligado à China utilizou iscas relacionadas às enchentes no Nepal e no Tibete para atingir organizações tibetanas com o objetivo de entregar o implante Sliver.",
+      "ai": true
+    },
+    {
       "id": "d39a5d4bbfae",
       "col": "seguranca",
       "source": "BleepingComputer",
@@ -142,20 +170,6 @@
       "ai": true
     },
     {
-      "id": "45b7d51f5c3c",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "date": "2026-12-12T14:10:19.000Z",
-      "excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "score": 0,
-      "titlePt": "Aplicativos móveis estão na linha de frente do cibercrime financeiro",
-      "summaryPt": "A IA está auxiliando cibercriminosos a realizar engenharia reversa em aplicativos móveis para descobrir credenciais e pontos de extremidade de API, apontando a necessidade de proteções de segurança.",
-      "ai": true
-    },
-    {
       "id": "eb9f99f2e292",
       "col": "seguranca",
       "source": "The Hacker News",
@@ -181,20 +195,6 @@
       "score": 0,
       "titlePt": "HashiCorp confirma que violação do HCP Terraform afetou clientes enquanto o serviço permanece offline",
       "summaryPt": "Uma violação no serviço HCP Terraform afetou um pequeno subconjunto de clientes, que foram informados diretamente pela empresa, e o serviço permanece offline.",
-      "ai": true
-    },
-    {
-      "id": "a998381d83f7",
-      "col": "seguranca",
-      "source": "The Hacker News",
-      "type": "noticia",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "date": "2026-12-12T10:10:06.000Z",
-      "excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the…",
-      "score": 0,
-      "titlePt": "Hackers do NemesIIS usam IA ARTEX para buscar chaves ASP.NET que podem preservar acesso pós-correção",
-      "summaryPt": "Atacantes usando a estrutura de IA ARTEX buscaram chaves de máquina e credenciais de banco de dados em servidores invadidos por meio da falha NemesIIS em ASP.NET clássico, conforme a Microsoft.",
       "ai": true
     },
     {
@@ -276,23 +276,23 @@
       "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
       "date": "2026-12-09T19:00:00.000Z",
       "excerpt": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry,…",
-      "score": 128,
+      "score": 135,
       "titlePt": "Codificação 3D: Fundamentos, Representações, Métodos, Benchmarks e Aplicações",
       "summaryPt": "Modelos generativos 3D modernos produzem malhas realistas, campos de radiância e gaussian splats, mas essas saídas carecem de estrutura explícita para edição, simulação e fabricação.",
       "ai": true
     },
     {
-      "id": "23d9176a6c43",
+      "id": "274d9af97cd7",
       "col": "papers",
       "source": "Hugging Face Daily Papers",
       "type": "preprint",
-      "url": "https://huggingface.co/papers/2612.17246",
-      "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
       "date": "2026-12-09T19:00:00.000Z",
-      "excerpt": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned…",
-      "score": 86,
-      "titlePt": "Compreendendo e aproveitando o conhecimento latente em grandes modelos de fundação",
-      "summaryPt": "Grandes modelos de fundação adquirem conhecimentos que nem sempre expressam ou utilizam de forma confiável, como responder corretamente a uma questão visual sem usar a imagem.",
+      "excerpt": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action…",
+      "score": 97,
+      "titlePt": "PyRUA-Coder 1.0: Rumo a um agente de uso de robô em mundo aberto e tempo real",
+      "summaryPt": "Agentes de uso de robôs devem conciliar a execução em tempo real e a generalização em mundo aberto. O texto observa que a necessidade de raciocínio explícito está atrelada à representação de ações baseada em texto.",
       "ai": true
     },
     {
@@ -304,7 +304,7 @@
       "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
       "date": "2026-12-08T19:00:00.000Z",
       "excerpt": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish…",
-      "score": 93,
+      "score": 95,
       "titlePt": "Object Anchor: Escalando renderização de vídeo generativa centrada em instâncias",
       "summaryPt": "A renderização generativa transforma renderizações 3D brutas em vídeos fotorrealistas, combinando controle espacial e de movimento da computação gráfica 3D com o realismo da geração de vídeos.",
       "ai": true
