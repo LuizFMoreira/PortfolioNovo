@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:50:32.847Z",
+  "updatedAt": "2026-12-20T15:00:12.043Z",
   "items": [
     {
       "id": "153fb1ae792c",
@@ -114,6 +114,34 @@
       "ai": true
     },
     {
+      "id": "f595eb2636fc",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "date": "2026-12-19T15:26:32.000Z",
+      "excerpt": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens of other projects. [...]",
+      "score": 0,
+      "titlePt": "Correções falsas em problemas do GitHub do OpenAI Codex e Claude Code propagam malware",
+      "summaryPt": "Atores de ameaças estão respondendo a relatórios de bugs no GitHub com correções falsas que induzem os usuários a executarem um comando do PowerShell que instala malware.",
+      "ai": true
+    },
+    {
+      "id": "dd53c142f6d7",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "date": "2026-12-19T15:17:34.000Z",
+      "excerpt": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
+      "score": 0,
+      "titlePt": "Violação na Konami afeta até 2,24 milhões de contas desde 2003",
+      "summaryPt": "A gigante japonesa de jogos Konami divulgou que hackers acessaram sistemas que armazenavam dados de contas de sua loja online, Konami Style, datados desde 2003.",
+      "ai": true
+    },
+    {
       "id": "a325a7c33da2",
       "col": "seguranca",
       "source": "The Hacker News",
@@ -167,34 +195,6 @@
       "score": 0,
       "titlePt": "Vazamento na Quest Diagnostics expõe dados de saúde de 2,45 milhões de pacientes",
       "summaryPt": "A gigante de laboratórios clínicos Quest Diagnostics confirmou que uma violação de dados divulgada em outubro expôs informações pessoais e médicas de aproximadamente 2,45 milhões de indivíduos.",
-      "ai": true
-    },
-    {
-      "id": "96d4e41f6a10",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "date": "2026-12-18T21:11:31.000Z",
-      "excerpt": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
-      "score": 0,
-      "titlePt": "FreshBooks tira plataforma de contabilidade do ar após ameaça de segurança",
-      "summaryPt": "A plataforma baseada em nuvem FreshBooks tirou seus sistemas do ar na quinta-feira após detectar uma ameaça de segurança, deixando clientes sem acesso por mais de 24 horas.",
-      "ai": true
-    },
-    {
-      "id": "8e65929329f3",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "date": "2026-12-18T20:12:09.000Z",
-      "excerpt": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
-      "score": 0,
-      "titlePt": "Gigantes da energia polonesas são atingidas por ataques cibernéticos que interrompem vendas em postos de gasolina",
-      "summaryPt": "Duas grandes empresas de energia polonesas, Orlen e Tauron, foram atingidas por ataques cibernéticos que interromperam operações e podem ter comprometido dados.",
       "ai": true
     },
     {
@@ -276,7 +276,7 @@
       "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
       "date": "2026-12-17T12:08:15.000Z",
       "excerpt": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input…",
-      "score": 64,
+      "score": 67,
       "titlePt": "ESPA: Um assistente pessoal eficiente e seguro alimentado por modelos de trilhões de parâmetros em dispositivos de consumo",
       "summaryPt": "O ESPA busca aumentar a capacidade de inferência de dispositivos locais para rodar modelos de fronteira, visando resolver preocupações de privacidade da inferência em nuvem.",
       "ai": true
@@ -290,7 +290,7 @@
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
       "date": "2026-12-17T09:40:56.000Z",
       "excerpt": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot…",
-      "score": 79,
+      "score": 85,
       "titlePt": "ARC-AGI-3D: Avaliando a execução de tarefas a partir de objetivos abstratos em ambientes 3D simulados",
       "summaryPt": "Os autores introduzem o ARC-AGI-3D, um benchmark baseado em física com 12 cenas, cinco domínios e 48 tarefas para avaliar a execução de tarefas por agentes em ambientes 3D.",
       "ai": true
@@ -304,7 +304,7 @@
       "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
       "date": "2026-12-13T19:00:00.000Z",
       "excerpt": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph…",
-      "score": 355,
+      "score": 91,
       "titlePt": "AASIST4: Um estudo em larga escala sobre detecção de deepfake de voz em modelos de base, dados e benchmarks",
       "summaryPt": "Apresentamos o AASIST4, um detector de deepfake de voz que generaliza o uso de modelos de base para identificar áudios de novos geradores, idiomas e canais.",
       "ai": true
