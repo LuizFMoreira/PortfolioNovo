@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T16:11:08.163Z",
+  "updatedAt": "2026-12-26T15:28:26.619Z",
   "items": [
     {
       "id": "28332c26199e",
@@ -114,6 +114,62 @@
       "ai": true
     },
     {
+      "id": "a4d4eb392296",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "date": "2026-12-26T14:31:40.000Z",
+      "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "score": 0,
+      "titlePt": "Kali Linux 2026.4 lançado com 5 novas ferramentas e GNOME 51",
+      "summaryPt": "O Kali Linux lançou a versão 2026.4, sua atualização final do ano, introduzindo cinco novas ferramentas de hacking, o ambiente de desktop GNOME 51, diversas atualizações de segurança e suporte aprimorado.",
+      "ai": true
+    },
+    {
+      "id": "b9394972bca7",
+      "col": "seguranca",
+      "source": "The Hacker News",
+      "type": "noticia",
+      "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "date": "2026-12-26T08:47:44.000Z",
+      "excerpt": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain…",
+      "score": 0,
+      "titlePt": "Violação na Nexi expõe dados de cartão de cerca de 42.000 transações, incluindo alguns CVVs",
+      "summaryPt": "O grupo de pagamentos italiano Nexi divulgou que detectou acesso não autorizado aos seus sistemas, permitindo que invasores coletassem dados confidenciais de transações de pagamento de um número limitado de clientes.",
+      "ai": true
+    },
+    {
+      "id": "90da9cebf1c7",
+      "col": "seguranca",
+      "source": "The Hacker News",
+      "type": "noticia",
+      "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "date": "2026-12-26T06:46:11.000Z",
+      "excerpt": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November…",
+      "score": 0,
+      "titlePt": "Skimmer WebRTC pode ter roubado dados de cartão de crédito de mais de 32.000 clientes da Supré",
+      "summaryPt": "A varejista de moda australiana Supré divulgou que mais de 32.000 clientes podem ter tido suas informações de cartão de crédito roubadas por agentes de ameaças em um ataque de skimming.",
+      "ai": true
+    },
+    {
+      "id": "c160a64b505c",
+      "col": "seguranca",
+      "source": "The Hacker News",
+      "type": "noticia",
+      "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "date": "2026-12-25T22:10:54.000Z",
+      "excerpt": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, took place between July and November 2026…",
+      "score": 0,
+      "titlePt": "Operação de fraude cibernética liderada pela INTERPOL apreende US$ 142 milhões e identifica 5.760 suspeitos",
+      "summaryPt": "Uma operação global de aplicação da lei levou à identificação de 5.760 suspeitos e à apreensão de cerca de US$ 142 milhões em ativos no combate ao crime financeiro cibernético.",
+      "ai": true
+    },
+    {
       "id": "4a3ad37d1c0f",
       "col": "seguranca",
       "source": "BleepingComputer",
@@ -128,48 +184,6 @@
       "ai": true
     },
     {
-      "id": "ae09608f5ff7",
-      "col": "seguranca",
-      "source": "The Hacker News",
-      "type": "noticia",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "date": "2026-12-25T10:01:01.000Z",
-      "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its…",
-      "score": 0,
-      "titlePt": "Lazarus implanta BLINDINGCAN reescrito com ferramentas para descriptografar senhas do Chrome e Edge",
-      "summaryPt": "Pesquisadores identificaram uma nova geração do backdoor BLINDINGCAN usado pelo Grupo Lazarus, vinculado à Coreia do Norte, visando uma máquina no Japão.",
-      "ai": true
-    },
-    {
-      "id": "97f72a19083b",
-      "col": "seguranca",
-      "source": "The Hacker News",
-      "type": "noticia",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "date": "2026-12-25T09:15:38.000Z",
-      "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three ways he found to get…",
-      "score": 0,
-      "titlePt": "Pesquisador encontra 3 contornos de certificado de cliente wolfSSL, todos corrigidos sem CVEs para rastreamento",
-      "summaryPt": "Um servidor nginx que rejeitou o certificado de um cliente aceitou a solicitação seguinte porque a primeira tentativa alterou as autoridades de certificação confiáveis.",
-      "ai": true
-    },
-    {
-      "id": "7c882282404a",
-      "col": "seguranca",
-      "source": "The Hacker News",
-      "type": "noticia",
-      "url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "date": "2026-12-25T06:53:34.000Z",
-      "excerpt": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The…",
-      "score": 0,
-      "titlePt": "Falha de certificado no iOS poderia permitir que invasores próximos forçassem iPhones a abrir PDFs do AirDrop sem toque",
-      "summaryPt": "Uma falha de certificado no iOS permitiu que um invasor próximo se passasse pelo dono de um iPhone e enviasse um arquivo aberto sem toque, correção lançada pela Apple no iOS 27.3.1.",
-      "ai": true
-    },
-    {
       "id": "ffab61f442dd",
       "col": "seguranca",
       "source": "BleepingComputer",
@@ -181,20 +195,6 @@
       "score": 0,
       "titlePt": "Vazamento de dados de saúde em Singapura afeta 1,1 milhão de pessoas",
       "summaryPt": "O NHG Health de Singapura divulgou uma violação de dados que afeta cerca de 1,1 milhão de pessoas, com indicação de que ferramentas de IA podem ter sido usadas.",
-      "ai": true
-    },
-    {
-      "id": "0bdc250ceaea",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "date": "2026-12-24T14:00:43.000Z",
-      "excerpt": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-      "score": 0,
-      "titlePt": "KFC do Japão alerta sobre vazamento de dados que afeta até 17,45 milhões de clientes",
-      "summaryPt": "A KFC do Japão divulgou que hackers violaram um serviço terceirizado de análise de dados em nuvem, expondo informações pessoais de usuários do aplicativo da empresa.",
       "ai": true
     },
     {
@@ -268,6 +268,20 @@
       "ai": true
     },
     {
+      "id": "a606fa3835d0",
+      "col": "papers",
+      "source": "Hugging Face Daily Papers",
+      "type": "preprint",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "date": "2026-12-23T19:00:00.000Z",
+      "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this…",
+      "score": 177,
+      "titlePt": "RSIBench: Agentes de IA podem melhorar seus próprios suportes?",
+      "summaryPt": "A autoaperfeiçoamento recursivo baseia-se em um loop simples no qual um sistema de IA melhora a si mesmo e cada versão atualizada repete o processo.",
+      "ai": true
+    },
+    {
       "id": "f7e09e7efffc",
       "col": "papers",
       "source": "Hugging Face Daily Papers",
@@ -276,23 +290,9 @@
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "date": "2026-12-23T19:00:00.000Z",
       "excerpt": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested.…",
-      "score": 84,
+      "score": 140,
       "titlePt": "3DGameAgentBench: Avaliando agentes de codificação sob requisitos de jogos em alteração",
       "summaryPt": "Agentes de codificação podem transformar descrições em linguagem natural em jogos 3D jogáveis, onde os usuários adicionam, revisam ou retiram requisitos ao longo do diálogo.",
-      "ai": true
-    },
-    {
-      "id": "257287419ed0",
-      "col": "papers",
-      "source": "Hugging Face Daily Papers",
-      "type": "preprint",
-      "url": "https://huggingface.co/papers/2612.31967",
-      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-      "date": "2026-12-23T19:00:00.000Z",
-      "excerpt": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates…",
-      "score": 76,
-      "titlePt": "AGI organizacional: de agentes autônomos a organizações auto-evolutivas",
-      "summaryPt": "A civilização humana atinge grandes avanços através de organizações duradouras com papéis claros e memória compartilhada, enquanto a pesquisa de IA se concentra isoladamente.",
       "ai": true
     },
     {
@@ -304,7 +304,7 @@
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "date": "2026-12-18T19:00:00.000Z",
       "excerpt": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls…",
-      "score": 71,
+      "score": 75,
       "titlePt": "ReSink: Por que reter estado recorrente quebra os sumidouros de atenção em LLMs híbridos",
       "summaryPt": "Modelos de linguagem híbridos intercalam recorrência linear com atenção softmax para limitar a memória do cache KV de contexto longo durante o atendimento.",
       "ai": true
