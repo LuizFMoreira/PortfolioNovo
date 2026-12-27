@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:28:26.619Z",
+  "updatedAt": "2026-12-27T15:49:56.536Z",
   "items": [
     {
       "id": "28332c26199e",
@@ -114,17 +114,45 @@
       "ai": true
     },
     {
-      "id": "a4d4eb392296",
+      "id": "5b681e89c940",
       "col": "seguranca",
       "source": "BleepingComputer",
       "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "date": "2026-12-26T14:31:40.000Z",
-      "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "date": "2026-12-27T15:37:46.000Z",
+      "excerpt": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
       "score": 0,
-      "titlePt": "Kali Linux 2026.4 lançado com 5 novas ferramentas e GNOME 51",
-      "summaryPt": "O Kali Linux lançou a versão 2026.4, sua atualização final do ano, introduzindo cinco novas ferramentas de hacking, o ambiente de desktop GNOME 51, diversas atualizações de segurança e suporte aprimorado.",
+      "titlePt": "Rogers alerta sobre violação de dados que afeta clientes de internet e TV",
+      "summaryPt": "A gigante canadense de telecomunicações Rogers Communications está alertando clientes sobre uma violação de dados após invasores obterem acesso a um sistema interno contendo informações de clientes.",
+      "ai": true
+    },
+    {
+      "id": "ada30f1d438a",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "date": "2026-12-26T16:49:38.000Z",
+      "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "score": 0,
+      "titlePt": "Orlando Health confirma interrupção causada por ciberataque ARTEX impulsionado por IA",
+      "summaryPt": "O sistema de saúde da Flórida, Orlando Health, confirmou que suas recentes interrupções foram causadas por um ciberataque com inteligência artificial ARTEX, que forçou a organização a tirar os sistemas de TI do ar.",
+      "ai": true
+    },
+    {
+      "id": "17a9de14ad22",
+      "col": "seguranca",
+      "source": "BleepingComputer",
+      "type": "noticia",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "date": "2026-12-26T15:32:34.000Z",
+      "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "score": 0,
+      "titlePt": "Coinbase confirma exploração no Dia de Natal após US$ 80 milhões em saques de criptomoedas",
+      "summaryPt": "A corretora de criptomoedas Coinbase confirmou que agentes de ameaças exploraram uma vulnerabilidade em sua plataforma no Dia de Natal para roubar fundos corporativos, após relatos de mais de US$ 86 milhões em saques suspeitos.",
       "ai": true
     },
     {
@@ -167,34 +195,6 @@
       "score": 0,
       "titlePt": "Operação de fraude cibernética liderada pela INTERPOL apreende US$ 142 milhões e identifica 5.760 suspeitos",
       "summaryPt": "Uma operação global de aplicação da lei levou à identificação de 5.760 suspeitos e à apreensão de cerca de US$ 142 milhões em ativos no combate ao crime financeiro cibernético.",
-      "ai": true
-    },
-    {
-      "id": "4a3ad37d1c0f",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "date": "2026-12-25T15:21:32.000Z",
-      "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-      "score": 0,
-      "titlePt": "Google encontra backdoor de um ano no Anacron que afeta Debian, Ubuntu e Kali Linux",
-      "summaryPt": "Pesquisadores de segurança do Google descobriram um backdoor inserido há um ano nos pacotes Anacron do Debian que pode permitir a elevação de privilégios para root.",
-      "ai": true
-    },
-    {
-      "id": "ffab61f442dd",
-      "col": "seguranca",
-      "source": "BleepingComputer",
-      "type": "noticia",
-      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "date": "2026-12-24T20:35:45.000Z",
-      "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-      "score": 0,
-      "titlePt": "Vazamento de dados de saúde em Singapura afeta 1,1 milhão de pessoas",
-      "summaryPt": "O NHG Health de Singapura divulgou uma violação de dados que afeta cerca de 1,1 milhão de pessoas, com indicação de que ferramentas de IA podem ter sido usadas.",
       "ai": true
     },
     {
@@ -268,20 +268,6 @@
       "ai": true
     },
     {
-      "id": "a606fa3835d0",
-      "col": "papers",
-      "source": "Hugging Face Daily Papers",
-      "type": "preprint",
-      "url": "https://huggingface.co/papers/2612.41450",
-      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-      "date": "2026-12-23T19:00:00.000Z",
-      "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this…",
-      "score": 177,
-      "titlePt": "RSIBench: Agentes de IA podem melhorar seus próprios suportes?",
-      "summaryPt": "A autoaperfeiçoamento recursivo baseia-se em um loop simples no qual um sistema de IA melhora a si mesmo e cada versão atualizada repete o processo.",
-      "ai": true
-    },
-    {
       "id": "f7e09e7efffc",
       "col": "papers",
       "source": "Hugging Face Daily Papers",
@@ -290,9 +276,23 @@
       "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
       "date": "2026-12-23T19:00:00.000Z",
       "excerpt": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested.…",
-      "score": 140,
+      "score": 227,
       "titlePt": "3DGameAgentBench: Avaliando agentes de codificação sob requisitos de jogos em alteração",
       "summaryPt": "Agentes de codificação podem transformar descrições em linguagem natural em jogos 3D jogáveis, onde os usuários adicionam, revisam ou retiram requisitos ao longo do diálogo.",
+      "ai": true
+    },
+    {
+      "id": "a606fa3835d0",
+      "col": "papers",
+      "source": "Hugging Face Daily Papers",
+      "type": "preprint",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "date": "2026-12-23T19:00:00.000Z",
+      "excerpt": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this…",
+      "score": 185,
+      "titlePt": "RSIBench: Agentes de IA podem melhorar seus próprios suportes?",
+      "summaryPt": "A autoaperfeiçoamento recursivo baseia-se em um loop simples no qual um sistema de IA melhora a si mesmo e cada versão atualizada repete o processo.",
       "ai": true
     },
     {
@@ -304,7 +304,7 @@
       "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
       "date": "2026-12-18T19:00:00.000Z",
       "excerpt": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls…",
-      "score": 75,
+      "score": 78,
       "titlePt": "ReSink: Por que reter estado recorrente quebra os sumidouros de atenção em LLMs híbridos",
       "summaryPt": "Modelos de linguagem híbridos intercalam recorrência linear com atenção softmax para limitar a memória do cache KV de contexto longo durante o atendimento.",
       "ai": true
